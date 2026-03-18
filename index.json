@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Dell XPS 13",
+    "price": 1200.50,
+    "image": "https://m.media-amazon.com/images/I/710EGJBdIML._AC_UF894,1000_QL80_.jpg",
+    "description": "Powerful ultrabook with Intel i7",
+    "category": "Laptop",
+    "stock": 15,
+    "specs": {
+      "cpu": "Intel Core i7-1360P",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "gpu": "Intel Iris Xe",
+      "display": "13.4 inch FHD"
+    }
+  },
+  {
+    "id": 2,
+    "name": "MacBook Pro M2",
+    "price": 1999.99,
+    "image": "https://www.jibalzone.com/media/6106/conversions/656d79cf8c9cc_646ca5bfd2c52_mbp-silver-select-202206-slider-slider.jpg",
+    "description": "Apple laptop with M2 chip",
+    "category": "Laptop",
+    "stock": 10,
+    "specs": {
+      "cpu": "Apple M2",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "gpu": "Apple GPU",
+      "display": "13.3 inch Retina"
+    }
+  },
+  {
+    "id": 3,
+    "name": "HP Pavilion Gaming",
+    "price": 950.00,
+    "image": "https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c06308601.png?imdensity=1&impolicy=Png_Res",
+    "description": "Gaming laptop",
+    "category": "Laptop",
+    "stock": 20,
+    "specs": {
+      "cpu": "Intel Core i5-12450H",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "gpu": "NVIDIA GTX 1650",
+      "display": "15.6 inch FHD"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Asus ROG Strix",
+    "price": 1500.75,
+    "image": "https://dlcdnwebimgs.asus.com/gain/94B5CF8C-95CE-49B7-8B14-91920181DAAB/w717/h525",
+    "description": "Gaming laptop with RGB",
+    "category": "Laptop",
+    "stock": 8,
+    "specs": {
+      "cpu": "AMD Ryzen 7 6800H",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "gpu": "RTX 3060",
+      "display": "15.6 inch 144Hz"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Lenovo ThinkPad X1",
+    "price": 1300.00,
+    "image": "https://p1-ofp.static.pub/medias/bWFzdGVyfHJvb3R8Mzk1MzcwfGltYWdlL3BuZ3xoNWEvaDBkLzE0MzMxMTYzMzQ0OTI2LnBuZ3w2MzhlYjUyZTJlYmVkOGYzZDY2YjcxNWZlZWY2MDIwMjRlMjkzNjY1OWU1MzRmMDdkNzQyZDdjM2IxMzIxN2Uw/lenovo-laptop-thinkpad-x1-extreme-hero.png",
+    "description": "Business laptop",
+    "category": "Laptop",
+    "stock": 12,
+    "specs": {
+      "cpu": "Intel Core i7-1260P",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "gpu": "Intel Iris Xe",
+      "display": "14 inch FHD"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Custom Desktop PC",
+    "price": 1800.00,
+    "image": "https://cdn.originpc.com/img/landing/custom-design/gallery/Harris-Keller/DSC03237-Edit-Edit.jpg",
+    "description": "High performance desktop",
+    "category": "Desktop",
+    "stock": 5,
+    "specs": {
+      "cpu": "Intel Core i9-13900K",
+      "ram": "32GB",
+      "storage": "2TB SSD",
+      "gpu": "RTX 4080",
+      "display": "Not included"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Mini PC Intel NUC",
+    "price": 600.00,
+    "image": "https://m.media-amazon.com/images/I/71g2bpsrkkL.jpg",
+    "description": "Compact mini PC",
+    "category": "Desktop",
+    "stock": 9,
+    "specs": {
+      "cpu": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "gpu": "Integrated",
+      "display": "Not included"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Gaming Desktop Ryzen",
+    "price": 1400.00,
+    "image": "https://example.com/images/ryzen-desktop.jpg",
+    "description": "Gaming desktop build",
+    "category": "Desktop",
+    "stock": 6,
+    "specs": {
+      "cpu": "AMD Ryzen 5 5600X",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "gpu": "RTX 3060",
+      "display": "Not included"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Workstation PC",
+    "price": 2200.00,
+    "image": "https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/ryzen-7-5800x-gaming-desktop-pc-0001-500x500.webp",
+    "description": "Professional workstation",
+    "category": "Desktop",
+    "stock": 4,
+    "specs": {
+      "cpu": "Intel Xeon",
+      "ram": "64GB",
+      "storage": "2TB SSD",
+      "gpu": "RTX A2000",
+      "display": "Not included"
+    }
+  },
+  {
+    "id": 10,
+    "name": "All-in-One PC",
+    "price": 1100.00,
+    "image": "https://www.gamingstorekh.com/Content/Upload/Item/bbcb1d24-e535-48b1-a5b3-b90dbc0edf47.png",
+    "description": "All-in-one desktop",
+    "category": "Desktop",
+    "stock": 7,
+    "specs": {
+      "cpu": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "gpu": "Integrated",
+      "display": "24 inch FHD"
+    }
+  }
+]
